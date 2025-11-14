@@ -15,7 +15,7 @@ const Home = () => {
     setError('');
     
     try {
-      const response = await axios.post('http://localhost:5000/api/stories/generate', formData);
+      const response = await axios.post('https://storyweaver-ai-30m1.onrender.com/api/stories/generate', formData);
       
       if (response.data.success) {
         setCurrentStory(response.data.data);
@@ -32,7 +32,7 @@ const Home = () => {
 
   const handleDownload = async (story) => {
     try {
-      const response = await axios.get(`http://localhost:5000/api/stories/${story.id || story._id}/download`, {
+      const response = await axios.get(`https://storyweaver-ai-30m1.onrender.com/api/stories/${story.id || story._id}/download`, {
         responseType: 'blob'
       });
       

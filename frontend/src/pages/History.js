@@ -14,7 +14,7 @@ const History = () => {
 
   const fetchStories = async () => {
     try {
-      const response = await axios.get('http://localhost:5000/api/stories');
+      const response = await axios.get('https://storyweaver-ai-30m1.onrender.com/api/stories');
       
       if (response.data.success) {
         setStories(response.data.data);

@@ -17,7 +17,7 @@ const StoryView = () => {
 
   const fetchStory = async () => {
     try {
-      const response = await axios.get(`http://localhost:5000/api/stories/${id}`);
+      const response = await axios.get(`https://storyweaver-ai-30m1.onrender.com/api/stories/${id}`);
       
       if (response.data.success) {
         setStory(response.data.data);
@@ -34,7 +34,7 @@ const StoryView = () => {
 
   const handleDownload = async (story) => {
     try {
-      const response = await axios.get(`http://localhost:5000/api/stories/${story.id || story._id}/download`, {
+      const response = await axios.get(`https://storyweaver-ai-30m1.onrender.com/api/stories/${story.id || story._id}/download`, {
         responseType: 'blob'
       });
       

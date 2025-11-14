@@ -9,6 +9,18 @@ const port = process.env.PORT;
 // Middleware
 app.use(cors());
 app.use(express.json());
+app.use(cors({
+  origin: [
+    'https://story-weaverr.vercel.app/', // Your live frontend URL
+    'http://localhost:4000', // Local development
+    'https://story-weaverr.vercel.app/' // Your actual frontend URL
+  ],
+  credentials: true,
+  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization', 'Accept']
+}));
+
+
 
 // MongoDB 
 mongoose.connect(process.env.MONGODB_URI)
