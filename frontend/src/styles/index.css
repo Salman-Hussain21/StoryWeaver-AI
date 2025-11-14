@@ -83,7 +83,7 @@ body {
 .card {
   background: var(--bg-card);
   border-radius: 16px;
-  padding: 2rem;
+  padding: 2rem 1rem;
   box-shadow: var(--shadow-lg);
   border: 1px solid var(--border);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -95,7 +95,10 @@ body {
 }
 
 /* Form Styles */
+
+
 .form-group {
+  display: block;
   margin-bottom: 1.5rem;
 }
 

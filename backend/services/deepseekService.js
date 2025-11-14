@@ -26,8 +26,8 @@ Create a complete story with these specifications:
 Generate a well-structured story that matches all requirements. Focus on engaging narrative and good flow. The story should be to the point of prompt, title, writting style and genre. 
 STRICT RULE: 
 01. Dont create any offensive or controversial story be carefull of that.
-02. Dont use Symbols in story or title. Also dont use big Hyphens like —, Instead use - with gap in left and right  
-03. Be aligned and Clean in text and story
+02. Never used "—" in your results, instead, use other symboles like "," ";" etc.
+03. Be aligned and Clean in text and story, always make story humanized and plagiarism free!!
   `;
 
   const requestBody = {

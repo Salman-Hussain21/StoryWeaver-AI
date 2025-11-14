@@ -27,10 +27,11 @@ const StoryForm = ({ onStoryGenerated, isLoading }) => {
 
   return (
     <div className="card fade-in">
-      <h2 style={{ marginBottom: '1.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+      <h2 style={{ marginBottom: '.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
         <Wand2 size={24} />
         Weave Your Story
       </h2>
+      <p style={{ marginBottom: '1.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>Short: 100-499 words - Medium: 500-999 words - Long: 1000-1500 words</p>
       
       <form onSubmit={onSubmit}>
         <div className="grid grid-2">
